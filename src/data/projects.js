@@ -49,6 +49,23 @@ export const projects = [
     categories: ['flutter', 'frontend'],
     status: 'Concluído',
     gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+  },
+
+  {
+    id: 5,
+    title: 'S3Bank — Site Institucional',
+    description:
+      'Landing page institucional de uma conta digital , desenvolvida em React com Vite para o meu TCC. Interface inspirada na linguagem visual de bancos digitais brasileiros, com cartão 3D interativo na Hero, comparativo dos níveis Bronze/Prata/Ouro/Diamante e seções de credibilidade e segurança.',
+    technologies: ['React', 'Vite', 'CSS'],
+    github: 'https://github.com/camposdevs/S3_Bank_react.git',
+    demo: 'https://s3bank.netlify.app/',
+    image: null,
+    featured: true,
+    stars: 0,
+    forks: 0,
+    categories: ['react', 'frontend'],
+    status: 'Em desenvolvimento',
+    gradient: 'linear-gradient(135deg, #6F42C1 0%, #3355D3 50%, #1E2B88 100%)',
   }
 
 ];
