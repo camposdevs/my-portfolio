@@ -7,8 +7,6 @@ import {
   Container,
   Grid,
   IconButton,
-  Snackbar,
-  Alert,
   Tooltip,
   Typography,
   alpha,
@@ -36,7 +34,7 @@ const CONTACTS = [
   {
     icon: <LinkedInIcon sx={{ fontSize: '1.5rem' }} />,
     label: 'LinkedIn',
-    value: 'https://www.linkedin.com/in/pedro-campos-leitao/',
+    value: 'linkedin.com/in/pedro-campos-leitao',
     href: profile.linkedin,
     copyable: false,
     color: '#0A66C2',
@@ -44,7 +42,7 @@ const CONTACTS = [
   {
     icon: <GitHubIcon sx={{ fontSize: '1.5rem' }} />,
     label: 'GitHub',
-    value: 'https://github.com/camposdevs',
+    value: 'github.com/camposdevs',
     href: profile.github,
     copyable: false,
     color: '#94A3B8',
@@ -75,10 +73,16 @@ function ContactCard({ contact, index }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
+      style={{ height: '100%' }}
     >
       <Card
         sx={{
+          display: 'block',
+          width: '100%',
+          height: '100%',
           p: 0,
+          backgroundColor: '#0B0F1A',
+          border: '1px solid rgba(255,255,255,0.08)',
           overflow: 'hidden',
           cursor: contact.href ? 'pointer' : 'default',
           '&:hover .contact-arrow': contact.href ? { opacity: 1, transform: 'translate(2px, -2px)' } : {},
@@ -89,7 +93,7 @@ function ContactCard({ contact, index }) {
         rel={contact.href && !contact.href.startsWith('mailto') ? 'noopener noreferrer' : undefined}
         style={{ textDecoration: 'none' }}
       >
-        <CardContent sx={{ p: 3, display: 'flex', alignItems: 'center', gap: 2.5 }}>
+        <CardContent sx={{ p: 3, height: '100%', display: 'flex', alignItems: 'center', gap: 2.5 }}>
           {/* Icon */}
           <Box
             sx={{
