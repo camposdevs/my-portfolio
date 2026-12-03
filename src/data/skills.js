@@ -8,11 +8,27 @@ export const skillCategories = [
     borderColor: '#61DAFB',
     skills: [
       'React',
+      'JavaScript',
       'TypeScript',
       'Next.js',
       'HTML5 & CSS3',
       'Material UI',
       'Tailwind CSS',
+    ],
+  },
+  {
+    id: 'mobile',
+    title: 'Mobile',
+    icon: 'PhoneAndroid',
+    color: '#02569B',
+    gradient: 'linear-gradient(135deg, #02569B22 0%, #0175C222 100%)',
+    borderColor: '#02569B',
+    skills: [
+      'Flutter',
+      'Dart',
+      'Provider',
+      'mobile_scanner (QR Code)',
+      'local_auth (biometria)',
     ],
   },
   {
@@ -26,6 +42,9 @@ export const skillCategories = [
       'Node.js',
       'Express',
       'Python',
+      'Supabase Auth',
+      'Supabase Edge Functions',
+      'Resend (e-mail transacional)',
     ],
   },
   {
@@ -36,6 +55,9 @@ export const skillCategories = [
     gradient: 'linear-gradient(135deg, #33679122 0%, #47A24822 100%)',
     borderColor: '#336791',
     skills: [
+      'PostgreSQL',
+      'Supabase',
+      'Row Level Security (RLS)',
       'MySQL',
       'MongoDB',
     ],
@@ -48,9 +70,11 @@ export const skillCategories = [
     gradient: 'linear-gradient(135deg, #FF990022 0%, #2496ED22 100%)',
     borderColor: '#FF9900',
     skills: [
-      'AWS (S3, EC2, Lambda)',
       'Vercel',
+      'Netlify',
+      'AWS (S3, EC2, Lambda)',
       'Linux',
+      'GitHub Actions (CI)',
     ],
   },
   {
@@ -61,6 +85,7 @@ export const skillCategories = [
     gradient: 'linear-gradient(135deg, #E91E6322 0%, #FF572222 100%)',
     borderColor: '#E91E63',
     skills: [
+      'Flutter Test',
       'React Testing Library',
       'Vitest',
     ],

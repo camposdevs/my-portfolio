@@ -3,7 +3,7 @@ export const experiences = [
     id: 1,
     company: 'SENAI Nadir Dias de Figueiredo',
     role: 'Técnico em Desenvolvimento de Sistemas',
-    period: '2025 – Atualmente',
+    period: '2025 – 2026',
     location: 'Osasco, SP',
     type: 'Curso Técnico',
     description:
